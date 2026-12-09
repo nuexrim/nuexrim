@@ -1,4 +1,4 @@
-## Hi there 👋
+## CAPYBARA Is All You Need
 
 <!--
 **Hyerimchoi711/Hyerimchoi711** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
