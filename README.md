@@ -1,4 +1,4 @@
-## CAPYBARA Is All You Need
+![Uploading Gemini_Generated_Image_tunlestunlestunl.png…]()
 
 <!--
 **Hyerimchoi711/Hyerimchoi711** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
