@@ -1,4 +1,6 @@
-![Uploading Gemini_Generated_Image_tunlestunlestunl.png…]()
+<img width="1926" height="2048" alt="Gemini_Generated_Image_tunlestunlestunl" src="https://github.com/user-attachments/assets/5cb11808-b56b-4437-90d6-2ef969f6b77b" />
+
+
 
 <!--
 **Hyerimchoi711/Hyerimchoi711** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
