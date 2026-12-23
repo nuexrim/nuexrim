@@ -7,11 +7,9 @@
 <!--x axis divider-->
 <!-- ![](/assets/images/horizontal-divider-gradient.gif) -->
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nuexrim/nuexrim/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nuexrim/nuexrim/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/nuexrim/nuexrim/output/github-snake.svg" />
-</picture>
+<!-- GitHub 테마(라이트/다크)에 맞는 이미지 하나만 표시 -->
+<a href="https://github.com/nuexrim#gh-light-mode-only"><img alt="github-snake" src="https://raw.githubusercontent.com/nuexrim/nuexrim/output/github-snake.svg#gh-light-mode-only" /></a>
+<a href="https://github.com/nuexrim#gh-dark-mode-only"><img alt="github-snake" src="https://raw.githubusercontent.com/nuexrim/nuexrim/output/github-snake-dark.svg#gh-dark-mode-only" /></a>
 
 </div>
 
