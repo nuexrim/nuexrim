@@ -2,7 +2,7 @@
 
 <div align="center">
 
-Feed the SNAKE 👩🏻‍💻
+### Feed the SNAKE
 <!-- [![image](https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=white)](https://bitlie.derikn.com/buymeacoffee) [![image](https://img.shields.io/badge/ko--fi-F16061?style=for-the-badge&logo=ko-fi&logoColor=white)](https://bitlie.derikn.com/ko-fi) -->
 
 <!--x axis divider-->
